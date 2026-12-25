@@ -1,5 +1,5 @@
 {
-  "name": "eco-community-import-validator",
+  "name": "@eco/community-import-validator",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
